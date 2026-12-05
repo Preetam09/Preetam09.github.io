@@ -40,10 +40,10 @@
   <div class="section-head"><p class="eyebrow">Featured</p><h2 id="featured-h">Featured projects</h2></div>
   <div class="cards">
     <article class="proj feature" id="trajectory">
-      <div class="proj-head"><h3>Pedestrian trajectory prediction</h3><span class="pill">In progress</span></div>
-      <span class="when">CSCE 689 Multi-Robot Systems · Sep 2026 – present</span>
-      <p>A graph-transformer model that predicts where pedestrians will walk, so a robot can plan a safe path through a crowd. Benchmarked on the ETH/UCY datasets (ADE/FDE), with control barrier functions for safety, tested on the Robotarium robot testbed. Results will be added when the project finishes.</p>
-      <div class="tags"><span>Graph transformers</span><span>ETH/UCY</span><span>ADE/FDE</span><span>Control barrier functions</span><span>Robotarium</span></div>
+      <div class="proj-head"><h3>Prediction-aware social navigation</h3></div>
+      <span class="when">CSCE 689 Multi-Robot Systems · Sep – Dec 2026</span>
+      <p>A robot that predicts where pedestrians will walk and plans a safe path through the crowd. I re-implemented Trajectron++, a graph neural network, in PyTorch and extended it with goals estimated as people walk: 18% lower prediction error near other people on held-out ETH/UCY scenes. The planner scores paths against 20 predicted futures, with a control barrier function for safety: ~70% lower navigation cost than a reactive baseline and no safety violations in 750 simulated runs. It also ran on a Robotarium robot, matching the simulation.</p>
+      <div class="tags"><span>PyTorch</span><span>Graph neural networks</span><span>Trajectron++</span><span>ETH/UCY</span><span>Control barrier functions</span><span>Robotarium</span></div>
     </article>
     <article class="proj">
       <div class="proj-head"><h3>Agent tracing</h3></div>

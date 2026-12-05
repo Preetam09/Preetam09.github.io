@@ -73,6 +73,12 @@
   <div class="section-head"><p class="eyebrow">Projects</p><h2 id="feat-h">Featured projects</h2></div>
   <div class="cards">
     <article class="proj">
+      <div class="proj-head"><h3>Prediction-aware social navigation</h3></div>
+      <span class="when">CSCE 689 Multi-Robot Systems · Sep – Dec 2026</span>
+      <p>A robot that predicts where pedestrians will walk and plans a safe path through the crowd. I re-implemented Trajectron++, a graph neural network, in PyTorch and extended it with estimated goals: 18% lower prediction error near other people. The planner, with a control barrier function for safety, cut navigation cost ~70% against a reactive baseline with no safety violations in 750 simulated runs, and ran on a Robotarium robot.</p>
+      <div class="tags"><span>PyTorch</span><span>Graph neural networks</span><span>Trajectron++</span><span>ETH/UCY</span><span>Control barrier functions</span><span>Robotarium</span></div>
+    </article>
+    <article class="proj">
       <div class="proj-head"><h3>Agent tracing</h3></div>
       <span class="when">Hugging Face Agents Course · 2025</span>
       <p>Added tracing to an LLM agent: which tool and which sub-agent ran, how long each took, and where each piece of information came from. Completed the course, including the final assignment.</p>
@@ -84,12 +90,6 @@
       <p>An interactive Tableau dashboard over ~660K road-accident records: accidents and casualties by severity with trend sparklines, broken down by vehicle type, road type, surface, weather and location.</p><p><a href="https://github.com/Preetam09/Tableau_Projects" target="_blank" rel="noopener">View on GitHub</a></p>
       <div class="tags"><span>Tableau</span><span>Data visualization</span></div>
     </article>
-    <article class="proj">
-      <div class="proj-head"><h3>Pedestrian trajectory prediction</h3><span class="pill">In progress</span></div>
-      <span class="when">CSCE 689 Multi-Robot Systems · Sep 2026 – present</span>
-      <p>A graph-transformer model that predicts where pedestrians will walk, so a robot can plan a safe path through a crowd. Benchmarked on the ETH/UCY datasets (ADE/FDE), with control barrier functions for safety, tested on the Robotarium robot testbed. Results will be added when the project finishes.</p>
-      <div class="tags"><span>Graph transformers</span><span>ETH/UCY</span><span>ADE/FDE</span><span>Control barrier functions</span><span>Robotarium</span></div>
-    </article>
   </div>
   <p class="more"><a href="projects.html">All projects →</a></p>
 </section>
@@ -98,7 +98,7 @@
   <div class="section-head">
     <p class="eyebrow">Now at Texas A&amp;M · live demo</p>
     <h2 id="demo-h">Robots in crowds</h2>
-    <p>A robot in a crowd has to guess where people are about to walk, not just where they are now. My course project trains a graph-transformer model to make that guess. This demo is a much simpler version: it predicts each person's next 1.6 seconds with a straight line and steers around those predictions. Click anywhere to give the robot a new goal.</p>
+    <p>A robot in a crowd has to guess where people are about to walk, not just where they are now. My course project uses a graph neural network (Trajectron++, built in PyTorch) to make that guess. This demo is a much simpler version: it predicts each person's next 1.6 seconds with a straight line and steers around those predictions. Click anywhere to give the robot a new goal.</p>
   </div>
   <div class="demo-card">
     <canvas id="demo" aria-label="Simulation: a robot predicts where pedestrians will walk and steers around them to reach a goal you choose"></canvas>
